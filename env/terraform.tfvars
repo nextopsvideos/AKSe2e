@@ -1,0 +1,6 @@
+rg_name = "AKSRG30"
+rg_location = "WestUS2"
+vnet_name = "AKSVNET30"
+subnet01_name = "Subnet01"
+acr_name = "nextopsacrt30"
+aks_name = "nextopsakst30"

@@ -1,0 +1,19 @@
+trigger:
+- none
+
+pool:
+  vmImage: ubuntu-latest
+
+variables:
+  SQLserverfqdn: "nextopssqlst30.database.windows.net"
+  DatabaseName: "mhcdb"
+  SQLserver: "nextopssqlst30"
+  ACRName: "nextopsacrt30.azurecr.io"
+
+stages:
+- stage: Build
+  displayName: 'DockerImage and Infra Build Stage'
+  jobs:
+  - job: Build
+    steps:
+    - task: AzureKeyVault@2
